@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HesnicalTask.Api/HesnicalTask.Api.csproj" />
+  <Project Path="HesnicalTask.Application/HesnicalTask.Application.csproj" />
+  <Project Path="HesnicalTask.Domain/HesnicalTask.Domain.csproj" />
+  <Project Path="HesnicalTask.Infrastructure/HesnicalTask.Infrastructure.csproj" />
+</Solution>
